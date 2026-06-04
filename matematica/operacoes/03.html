@@ -10,7 +10,9 @@
 
     <title>Atividades</title>
     <link rel="alternate" href="android-app://com.mercadolibre/meli/home" />
-  </head>
+  
+<script src="../../js/tracker.js"></script>
+</head>
   <body>
         <div class="area" >
       <ul class="circles">
@@ -62,11 +64,11 @@
           var x = document.getElementById("resultado");
 
           if(x.value == "14,60"){
-            alert("Acertou, Parabéns!");
+            trackCorrect(); alert("Acertou, Parabéns!");
             window.location.href = "04.html";
           }
           else{
-            alert("Errado, tente novamente");
+            trackWrong(); alert("Errado, tente novamente");
           }
        
       }
